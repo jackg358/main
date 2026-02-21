@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Oxzenon Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="./css/style.css">
+    <link rel="stylesheet" type="text/css" href="./fontawesome-free-7.0.0-web/css/all.css">
+    <script src="./js/all.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- Hamburger button for mobile -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+    </button>
+
+    <div class="head-section" id="headSection">
+        <div id="portfolio">
+           <h2>Oxzenon <span>Portfolio.</span></h2>
+        </div>
+
+        <div id="links">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div id="socials">
+            <ul>
+                <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="banner">
+        <div id="brand-name">
+            Hello,
+            <h1>I'm Oxzenon</h1>
+            <h3>A Growth strategist | a web dev | web3 guy</h3>
+            From Nigeria
+        <br>
+            <button><a href="#">Hire Me</a></button>
+        </div>
+
+        <div id="banner-img">
+            <img src="./img/Oxzenon Pf.jpg" alt="Oxzenon Profile">
+        </div>
+    </div>
+
+    <div id="About">
+        <h3>About Me</h3>
+    </div>
+
+    <div class="banner1">
+        <div id="banner1-img">
+            <img src="./img/Oxzenon Pf.jpg" alt="Oxzenon">
+        </div>
+
+        <div id="banner1-content">
+            <h3>Web3 is my passion</h3>
+            <p>
+                Hey I'm Oxzenon a passionate and a forward thinking web3 enthusiast, frontend developer
+                , and crypto native dedicated to building and supporting the decentralized future. 
+            </p>
+            <p>
+                Over the past few years, I've immersed myself deeply info blockchain space
+                from contributing to early projects, to helping web3 communities grow organically, 
+                to designing responsive, modern interface for DApps, NFT platforms, and DAO dashboards.
+            </p>
+            <p>
+                I specialize in frontend development, working primarily with HTML, CSS, Javascript, and React and more recently 
+                like Next.js and web3.js to integrate blockchain features directly into users interface. Whether it's designing token
+                dashboards, shilling memecoins with potential, or moderating active communities, I bring energy, creativity
+                , and consistency to the table.
+            </p>
+            <p>
+                I believe in the power of permissionless innovation, open-source contribution, and creating tools that empowers real users not just hype.
+                <br>
+                When I am not coding or grinding web3, I'm keeping up with the emerging trends, spotting undervalued gems, or 
+                helping new users navigate crypto safely.
+            </p>
+            <p>
+                Let's build, connect, and shape the decentralized internet one line of code, one post, and one block at a time.
+            </p>
+            <button>Download CV</button>
+        </div>
+    </div>
+
+    <div id="Skills">
+        <h3>My Skills</h3>
+    </div>
+
+    <div class="skill-section">
+        <div class="skill-content">
+            <div id="content">
+                <h2>Skills Reflect Our Knowledge.</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Optio doloremque tenetur mollitia, qui dolore nihil. Expedita
+                    provident commodi blanditiis voluptas dolorum?
+                    Molestias tenetur deleniti ratione minus impedit rem. Quia, ab!
+                </p>
+                <div id="year">
+                    10 <span>Years Of Experience</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-result">
+            <div id="HTML">
+                <h3>HTML</h3>
+                90%
+            </div>
+            <div id="CSS">
+                <h3>CSS</h3>
+                95%
+            </div>
+            <div id="js">
+                <h3>Javascript</h3>
+                75%
+            </div>
+        </div>
+    </div>
+
+    <div class="web3">
+        <div id="trading">
+            <h3>TRADING</h3>
+            85%
+        </div>
+        <div id="defi">
+            <h3>DEFI</h3>
+            98%
+        </div>
+        <div id="community">
+            <h3>COMMUNITY</h3>
+            95%
+        </div>
+    </div>
+
+    <div id="services">
+        <h2>My Services</h2>
+        <div class="skill-1">
+            <ul>
+                <li><a href="#"><i class="fa-brands fa-square-web-awesome"></i></a><h3>Web Development</h3></li>
+                <li><a href="#"><i class="fa-solid fa-paintbrush"></i></a><h3>Graphics Design</h3></li>
+                <li><a href="#"><i class="fa-solid fa-money-bill-trend-up"></i></a><h3>Digital Marketing</h3></li>
+            </ul>
+        </div>
+        <div class="skill-2">
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-icons"></i></a><h3>Icon Design</h3></li>
+                <li><a href="#"><i class="fa-solid fa-camera-retro"></i></a><h3>Photography</h3></li>
+                <li><a href="#"><i class="fa-brands fa-app-store"></i></a><h3>App Development</h3></li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="contact">
+        <h2>Contact Me</h2>
+        Have Any Project?
+    </div>
+
+    <div class="button">
+        <button>Let's Chat</button>
+    </div>
+
+    <script>
+        const toggle = document.getElementById('menuToggle');
+        const nav = document.getElementById('headSection');
+        toggle.addEventListener('click', () => {
+            nav.classList.toggle('nav-open');
+        });
+    </script>
+</body>
+</html>

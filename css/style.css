@@ -1,0 +1,552 @@
+/* ========================
+   BASE STYLES
+======================== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ========================
+   HEADER / NAV
+======================== */
+.head-section {
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    left: 0;
+    top: 0;
+    display: flex;
+    gap: 2em;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 0.5em 1.5em;
+    backdrop-filter: blur(6px);
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#portfolio {
+    color: white;
+    text-align: center;
+    padding: 0.6em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#portfolio h2 {
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+#portfolio h2 span {
+    color: orangered;
+    font-size: 30px;
+}
+
+#links {
+    text-align: center;
+    padding: 0.5em;
+}
+
+#links ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 0.2em;
+    justify-content: center;
+}
+
+#links li a {
+    color: orangered;
+    text-decoration: none;
+    margin: 0.5em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+}
+
+#links li a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+#socials {
+    padding: 0.5em;
+}
+
+#socials ul {
+    display: flex;
+    list-style: none;
+    gap: 0.3em;
+}
+
+#socials li a {
+    color: orangered;
+    margin: 0.5em;
+    font-size: 22px;
+    display: inline-block;
+}
+
+#socials li a:hover {
+    color: white;
+    border: 1px solid orangered;
+    background: orangered;
+}
+
+/* Hamburger button - hidden on desktop */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5em;
+    position: fixed;
+    top: 1em;
+    right: 1em;
+    z-index: 1100;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: orangered;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+/* ========================
+   BANNER (HERO)
+======================== */
+.banner {
+    margin-top: 6em;
+    padding: 3em 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2em;
+    animation: pop-up 3s ease-in forwards;
+}
+
+#brand-name {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: orangered;
+    flex: 1 1 300px;
+}
+
+#brand-name h1 {
+    color: white;
+    margin: 0.2em 0;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
+#brand-name h3 {
+    color: orangered;
+    margin: 0.2em 0;
+    font-size: clamp(0.85rem, 2vw, 1.1rem);
+}
+
+#brand-name button {
+    background: orangered;
+    padding: 0.5em 1.2em;
+    border: 1px solid orangered;
+    border-radius: 0.5em;
+    color: white;
+    margin-top: 1em;
+    cursor: pointer;
+}
+
+#brand-name button a {
+    color: white;
+    text-decoration: none;
+}
+
+#banner-img {
+    flex: 0 1 220px;
+    max-width: 260px;
+}
+
+#banner-img img {
+    width: 100%;
+    border: 2px solid orangered;
+    display: block;
+}
+
+@keyframes pop-up {
+    from { transform: translateY(300px); opacity: 0; }
+    to   { transform: translateY(0);     opacity: 1; }
+}
+
+/* ========================
+   ABOUT
+======================== */
+#About {
+    text-align: center;
+    font-size: 20px;
+    color: orangered;
+    text-decoration: underline;
+    padding: 1em;
+    clear: both;
+}
+
+.banner1 {
+    padding: 2em 5%;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2em;
+    animation: drive-in 1.5s ease-out forwards;
+}
+
+#banner1-img {
+    flex: 0 1 200px;
+    max-width: 220px;
+}
+
+#banner1-img img {
+    width: 100%;
+    border: 2px solid orangered;
+    display: block;
+}
+
+#banner1-content {
+    flex: 1 1 280px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+#banner1-content p {
+    margin-bottom: 0.8em;
+}
+
+#banner1-content h3 {
+    color: orangered;
+    font-size: 20px;
+    margin-bottom: 0.5em;
+}
+
+#banner1-content button {
+    padding: 0.5em 1.2em;
+    background: orangered;
+    color: white;
+    border-radius: 0.5em;
+    border: 0.5px solid orangered;
+    cursor: pointer;
+    margin-top: 0.5em;
+}
+
+@keyframes drive-in {
+    from { transform: translateX(200px); opacity: 0; }
+    to   { transform: translateX(0);     opacity: 1; }
+}
+
+/* ========================
+   SKILLS
+======================== */
+#Skills {
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+    color: orangered;
+    padding: 1em;
+    clear: both;
+}
+
+.skill-section {
+    padding: 1em 5%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    align-items: flex-start;
+}
+
+.skill-content {
+    flex: 1 1 280px;
+}
+
+#content p {
+    line-height: 1.6;
+}
+
+#content h2 {
+    color: orangered;
+    margin-bottom: 0.5em;
+}
+
+#year {
+    color: orangered;
+    font-size: 25px;
+    margin-top: 0.8em;
+}
+
+#year span {
+    font-size: 15px;
+}
+
+.content-result {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    padding: 0.5em;
+    flex: 0 1 auto;
+    align-items: flex-start;
+}
+
+#HTML, #CSS, #js {
+    text-align: center;
+    padding: 0.5em;
+    font-size: 28px;
+    min-width: 80px;
+}
+
+#HTML h3, #CSS h3, #js h3 {
+    color: orangered;
+    font-size: 14px;
+}
+
+.web3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    padding: 0.5em 5%;
+    justify-content: flex-end;
+    clear: both;
+}
+
+#trading, #defi, #community {
+    text-align: center;
+    padding: 0.5em;
+    font-size: 28px;
+    min-width: 80px;
+}
+
+#trading h3, #defi h3, #community h3 {
+    color: orangered;
+    font-size: 14px;
+}
+
+/* ========================
+   SERVICES
+======================== */
+#services {
+    padding: 3em 5%;
+    text-align: center;
+    color: orangered;
+    clear: both;
+}
+
+#services h2 {
+    margin-bottom: 1em;
+}
+
+.skill-1, .skill-2 {
+    padding: 0.5em;
+}
+
+.skill-1 ul, .skill-2 ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    padding: 0;
+}
+
+.skill-1 ul li, .skill-2 ul li {
+    margin: 1em 1.5em;
+    text-align: center;
+    min-width: 100px;
+}
+
+.skill-1 li a, .skill-2 li a {
+    color: orangered;
+    font-size: 1.8em;
+    display: block;
+    margin-bottom: 0.3em;
+}
+
+.skill-1 li h3, .skill-2 li h3 {
+    font-size: 14px;
+    color: white;
+    margin-top: 0.3em;
+}
+
+/* ========================
+   CONTACT
+======================== */
+#contact {
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: orangered;
+    padding: 2em 1em 0.5em;
+}
+
+#contact h2 {
+    color: orangered;
+    margin-bottom: 0.3em;
+}
+
+.button {
+    text-align: center;
+    margin: 1.5em;
+    padding-bottom: 3em;
+}
+
+.button button {
+    background: orangered;
+    padding: 0.6em 1.5em;
+    color: white;
+    border: 1px solid orangered;
+    border-radius: 0.5em;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ========================
+   RESPONSIVE — TABLET (max 768px)
+======================== */
+@media (max-width: 768px) {
+
+    /* Show hamburger, hide nav items by default */
+    .menu-toggle {
+        display: flex;
+    }
+
+    .head-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0.8em 1em;
+        gap: 0;
+        max-height: 60px;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+    }
+
+    .head-section.nav-open {
+        max-height: 400px;
+    }
+
+    #links ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    #links li a {
+        font-size: 16px;
+        display: block;
+        padding: 0.4em 0;
+    }
+
+    #socials ul {
+        gap: 0.5em;
+    }
+
+    /* Hero */
+    .banner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-top: 70px;
+        padding: 2em 1em;
+    }
+
+    #banner-img {
+        max-width: 200px;
+        margin: 0 auto;
+    }
+
+    /* About */
+    .banner1 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5em 1em;
+    }
+
+    #banner1-img {
+        max-width: 180px;
+        margin: 0 auto;
+    }
+
+    /* Skills */
+    .skill-section {
+        flex-direction: column;
+        gap: 1.5em;
+    }
+
+    .content-result {
+        justify-content: center;
+    }
+
+    .web3 {
+        justify-content: center;
+    }
+
+    /* Services */
+    #services {
+        padding: 2em 1em;
+        margin: 0;
+    }
+
+    .skill-1 ul li, .skill-2 ul li {
+        margin: 0.8em;
+    }
+}
+
+/* ========================
+   RESPONSIVE — MOBILE (max 480px)
+======================== */
+@media (max-width: 480px) {
+
+    #portfolio h2 {
+        font-size: 16px;
+    }
+
+    #portfolio h2 span {
+        font-size: 18px;
+    }
+
+    .banner {
+        padding: 1.5em 0.8em;
+    }
+
+    #brand-name h1 {
+        font-size: 1.8rem;
+    }
+
+    #brand-name h3 {
+        font-size: 0.82rem;
+    }
+
+    #banner1-content {
+        font-size: 14px;
+    }
+
+    .content-result {
+        gap: 1em;
+    }
+
+    #HTML, #CSS, #js,
+    #trading, #defi, #community {
+        font-size: 22px;
+    }
+
+    .skill-1 ul, .skill-2 ul {
+        gap: 0.5em;
+    }
+
+    .skill-1 ul li, .skill-2 ul li {
+        margin: 0.5em;
+    }
+}
